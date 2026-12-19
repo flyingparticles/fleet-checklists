@@ -52,7 +52,7 @@ jobs:
         run: sudo apt-get update -q && sudo apt-get install -y -q protobuf-compiler libprotobuf-dev && protoc --version
 
       - name: Compile checklists
-        uses: alexnj/aviation-checklist-compiler-action@347af48ff1a261917319d88dd1c6777d40c57a26 # v1.2.1
+        uses: alexnj/aviation-checklist-compiler-action@a2a2973e5f8d75f0bf0c03e8da594f2725a5adef # v1.2.3
         with:
           create_release: false
           formats: 4col,csv,ace,gplt,fmd,card
